@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1>Josie Binkley</h1>
+
+<p>Hi! I'm a student interested in research, technology, and design.</p>
+
+<h2>Recent Blog Posts</h2>
+<ul>
+  {{ range first 5 (where .Site.RegularPages "Section" "posts") }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}
