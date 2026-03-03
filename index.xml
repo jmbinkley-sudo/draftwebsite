@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Home on My New Hugo Project</title>
+    <link>https://example.org/</link>
+    <description>Recent content in Home on My New Hugo Project</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 03 Mar 2026 09:44:51 -0500</lastBuildDate>
+    <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building My Website with Hugo</title>
+      <link>https://example.org/posts/my-first-post/</link>
+      <pubDate>Tue, 03 Mar 2026 09:44:51 -0500</pubDate>
+      <guid>https://example.org/posts/my-first-post/</guid>
+      <description>&lt;p&gt;This is my first blog post!&lt;/p&gt;&#xA;&lt;p&gt;For this project, I built a personal website using Hugo and the Mac terminal. It was surprisingly straightforward once I understood the layout system.&lt;/p&gt;&#xA;&lt;p&gt;I like how lightweight and customizable Hugo is. I really struggled to figure out using the MacOS Terminal with complex themes, so I kept it extremely simple for the sake of neatness. All of that being said, I am proud of the website I created!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Resume</title>
+      <link>https://example.org/resume/</link>
+      <pubDate>Tue, 03 Mar 2026 09:39:23 -0500</pubDate>
+      <guid>https://example.org/resume/</guid>
+      <description>&lt;hr&gt;&#xA;&lt;h2 id=&#34;title-resume&#34;&gt;title: &amp;ldquo;Resume&amp;rdquo;&lt;/h2&gt;&#xA;&lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;B.S. in Neuroscience, William &amp;amp; Mary (2026)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;experience&#34;&gt;Experience&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Research Assistant (2022-Present)&lt;/li&gt;&#xA;&lt;li&gt;Substitute Teacher (2022-Present)&lt;/li&gt;&#xA;&lt;li&gt;Resident Assistant (2024-Present)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;skills&#34;&gt;Skills&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Data Analysis&lt;/li&gt;&#xA;&lt;li&gt;Writing&lt;/li&gt;&#xA;&lt;li&gt;SQL&lt;/li&gt;&#xA;&lt;li&gt;Public Speaking&lt;/li&gt;&#xA;&lt;li&gt;Communication&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;projects&#34;&gt;Projects&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Neurological Electrophysiology (2022-2023)&lt;/li&gt;&#xA;&lt;li&gt;Experimental Surgical Neuromodulation Device Develpment (2024-Present)&lt;/li&gt;&#xA;&lt;li&gt;Histology and Microspy Assisted Tissue Analysis (2024-2025)&lt;/li&gt;&#xA;&lt;li&gt;Bioengineering with Diatoms (2025-Present)&lt;/li&gt;&#xA;&lt;li&gt;Personal website with Hugo&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>
